@@ -3,22 +3,21 @@
     <channel>
         <title>Plus One</title>
         <item>
-            <title>0.4.0</title>
-            <pubDate>Tue, 22 Dec 2026 02:12:17 -0800</pubDate>
-            <sparkle:version>202612220207</sparkle:version>
-            <sparkle:shortVersionString>0.4.0</sparkle:shortVersionString>
+            <title>0.5.0</title>
+            <pubDate>Tue, 22 Dec 2026 11:29:57 -0800</pubDate>
+            <sparkle:version>202612221126</sparkle:version>
+            <sparkle:shortVersionString>0.5.0</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
             <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description><![CDATA[<h3>New in 0.4.0</h3>
+            <description><![CDATA[<h3>New in 0.5.0</h3>
 <ul>
-<li><b>Google Docs and Sheets from your chats.</b> Plus One now finds the documents mentioned in the chats and files you pick, and lists them in Meeting prep so you can add them with one click. Without topics the latest come first; with topics, the best matches. Nothing in a document is sent to Claude unless you add it. For Codex chats, they appear once the chat's context has loaded.</li>
-<li><b>A tidier start screen.</b> Prepare always stays in view, and a long agenda scrolls inside its box.</li>
-<li><b>Switching Google account</b> asks first, because your calendar switches too, and keeps the documents you've already added.</li>
-<li><b>Fixed:</b> if Docs or Sheets was left unticked when signing in to Google, Plus One now says which one is missing and lets you sign in again.</li>
-<li><b>Fixed:</b> the right side of the start screen could be cut off in a narrow window.</li>
+<li><b>Plus One can pick the Google docs for a meeting.</b> When you click Prepare, Claude chooses up to three documents mentioned in your chats and files that fit the meeting, and reads them. You see each one and why, and can remove any. You're asked when you connect Google; if you're already connected it stays off until you click Turn on. You can change it in the Add Google Doc or Sheet window.</li>
+<li><b>Clearer steps for adding an API key,</b> with a button for each page, what a meeting costs, and a plain message when something's wrong with the key.</li>
+<li><b>Out of credit?</b> A banner says so and takes you to add some. In a meeting the transcript keeps being saved, and cards then cover what was said meanwhile. A debrief that was waiting is written once your account works again.</li>
+<li>There are similar banners for a spending limit, a billing problem, and a key that has expired or been deleted.</li>
 </ul>
 ]]></description>
-            <enclosure url="https://github.com/bobcowherd/plusone-releases/releases/download/0.4.0-202612220207/Plus-One-0.4.0-202612220207.dmg" length="226941861" type="application/octet-stream" sparkle:edSignature="SLmXAW/ZGS8cdqiXodt0TR1T8A2YSgczS3sbuAMTqTlD+iBLzOH6c1ks+n8EWGvvnWs9mpyEQl2yjYBHRYUvDA=="/>
+            <enclosure url="https://github.com/bobcowherd/plusone-releases/releases/download/0.5.0-202612221126/Plus-One-0.5.0-202612221126.dmg" length="227175402" type="application/octet-stream" sparkle:edSignature="OdrNXSYS+PYaOEKIPlzubOPXQp8kbJNapIEzpH1bSg5r3E4bmVPU6LaFH5VdYtojyemF4lgJCXmWlbiQP0iWDw=="/>
         </item>
     </channel>
 </rss>
