@@ -3,13 +3,20 @@
     <channel>
         <title>Plus One</title>
         <item>
-            <title>0.1.0</title>
-            <pubDate>Mon, 21 Dec 2026 17:44:05 -0800</pubDate>
-            <sparkle:version>202612211731</sparkle:version>
-            <sparkle:shortVersionString>0.1.0</sparkle:shortVersionString>
+            <title>0.2.0</title>
+            <pubDate>Mon, 21 Dec 2026 21:59:57 -0800</pubDate>
+            <sparkle:version>202612212155</sparkle:version>
+            <sparkle:shortVersionString>0.2.0</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
             <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <enclosure url="https://github.com/bobcowherd/plusone-releases/releases/download/0.1.0-202612211731/Plus-One-0.1.0-202612211731.dmg" length="226499377" type="application/octet-stream" sparkle:edSignature="GxQiNTnhxQrJWf359ScFYGv1YkGnT1QeQ+5Rl9GPs1qXa/cyWk8kzX/QWv506kgM6dswE0womSkZUMDtcy+TBw=="/>
+            <description><![CDATA[<h3>New in 0.2.0</h3>
+<ul>
+<li><b>Screenshots.</b> Click the camera during a meeting (or press Control-Option-2) to save a slide, spreadsheet or whiteboard with your debrief. Nothing you observe is saved unless you do.</li>
+<li><b>No lost debriefs.</b> If Plus One closes in the middle of a meeting, it writes the debrief the next time you open it.</li>
+<li><b>Prepare runs only when you press it.</b> Using a calendar invite now just fills in the details, so you can add documents first.</li>
+</ul>
+]]></description>
+            <enclosure url="https://github.com/bobcowherd/plusone-releases/releases/download/0.2.0-202612212155/Plus-One-0.2.0-202612212155.dmg" length="226801082" type="application/octet-stream" sparkle:edSignature="IXPIlWt0FdPvijloaYbX8It9ssN3GujWi2fk9AeRDRnDVuASllUBI0kjn/FyqgfOUDL8zUKnJlnWd+ZxoQRPBQ=="/>
         </item>
     </channel>
 </rss>
