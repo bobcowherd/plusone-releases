@@ -1,6 +1,15 @@
-<?xml version="1.0" encoding="utf-8"?>
-<rss version="2.0" xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle">
+<?xml version="1.0" standalone="yes"?>
+<rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
     <channel>
         <title>Plus One</title>
+        <item>
+            <title>0.1.0</title>
+            <pubDate>Mon, 21 Dec 2026 17:44:05 -0800</pubDate>
+            <sparkle:version>202612211731</sparkle:version>
+            <sparkle:shortVersionString>0.1.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <enclosure url="https://github.com/bobcowherd/plusone-releases/releases/download/0.1.0-202612211731/Plus-One-0.1.0-202612211731.dmg" length="226499377" type="application/octet-stream" sparkle:edSignature="GxQiNTnhxQrJWf359ScFYGv1YkGnT1QeQ+5Rl9GPs1qXa/cyWk8kzX/QWv506kgM6dswE0womSkZUMDtcy+TBw=="/>
+        </item>
     </channel>
 </rss>
