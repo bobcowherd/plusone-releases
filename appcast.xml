@@ -3,21 +3,19 @@
     <channel>
         <title>Plus One</title>
         <item>
-            <title>0.5.0</title>
-            <pubDate>Tue, 22 Dec 2026 11:29:57 -0800</pubDate>
-            <sparkle:version>202612221126</sparkle:version>
-            <sparkle:shortVersionString>0.5.0</sparkle:shortVersionString>
+            <title>0.5.1</title>
+            <pubDate>Wed, 23 Dec 2026 13:30:42 -0800</pubDate>
+            <sparkle:version>202612231325</sparkle:version>
+            <sparkle:shortVersionString>0.5.1</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
             <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description><![CDATA[<h3>New in 0.5.0</h3>
+            <description><![CDATA[<h3>New in 0.5.1</h3>
 <ul>
-<li><b>Plus One can pick the Google docs for a meeting.</b> When you click Prepare, Claude chooses up to three documents mentioned in your chats and files that fit the meeting, and reads them. You see each one and why, and can remove any. You're asked when you connect Google; if you're already connected it stays off until you click Turn on. You can change it in the Add Google Doc or Sheet window.</li>
-<li><b>Clearer steps for adding an API key,</b> with a button for each page, what a meeting costs, and a plain message when something's wrong with the key.</li>
-<li><b>Out of credit?</b> A banner says so and takes you to add some. In a meeting the transcript keeps being saved, and cards then cover what was said meanwhile. A debrief that was waiting is written once your account works again.</li>
-<li>There are similar banners for a spending limit, a billing problem, and a key that has expired or been deleted.</li>
+<li><b>Fixed: meetings missing on a very full calendar.</b> Lots of reminders and all-day entries could hide an upcoming meeting. Plus One now keeps looking until it finds your next three, up to two weeks ahead.</li>
+<li><b>Pick for me.</b> If you turned off letting Plus One pick docs for your meetings, a link above the suggested docs turns it on again.</li>
 </ul>
 ]]></description>
-            <enclosure url="https://github.com/bobcowherd/plusone-releases/releases/download/0.5.0-202612221126/Plus-One-0.5.0-202612221126.dmg" length="227175402" type="application/octet-stream" sparkle:edSignature="OdrNXSYS+PYaOEKIPlzubOPXQp8kbJNapIEzpH1bSg5r3E4bmVPU6LaFH5VdYtojyemF4lgJCXmWlbiQP0iWDw=="/>
+            <enclosure url="https://github.com/bobcowherd/plusone-releases/releases/download/0.5.1-202612231325/Plus-One-0.5.1-202612231325.dmg" length="227185742" type="application/octet-stream" sparkle:edSignature="wGwxQezVEINvO5Dvvaai3SayUZslXk0xfzBSp+y/ATpmdDMypUtUqN7urH/R2ZDNtpjga3l4ul5Z1m5NNh4sDQ=="/>
         </item>
     </channel>
 </rss>
