@@ -3,23 +3,21 @@
     <channel>
         <title>Plus One</title>
         <item>
-            <title>0.6.0</title>
-            <pubDate>Thu, 24 Dec 2026 19:14:27 -0900</pubDate>
-            <sparkle:version>202612241902</sparkle:version>
-            <sparkle:shortVersionString>0.6.0</sparkle:shortVersionString>
+            <title>0.6.1</title>
+            <pubDate>Fri, 25 Dec 2026 12:01:35 -0900</pubDate>
+            <sparkle:version>202612251147</sparkle:version>
+            <sparkle:shortVersionString>0.6.1</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
             <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description><![CDATA[<h3>New in 0.6.0</h3>
+            <description><![CDATA[<h3>New in 0.6.1</h3>
 <ul>
-<li><b>Delete a past meeting.</b> Click the trash in History or on a debrief. Every copy goes, including the ones in your projects. Undo brings it back, or skip the Trash to delete it for good.</li>
-<li><b>Meetings without a debrief</b> now show in History, so you can delete those too.</li>
-<li><b>See a sample meeting.</b> One minute, with sound, to see what Plus One does. It's on the first screen and in the Help menu.</li>
-<li><b>Check your sound</b> before a meeting: Plus One tells you whether it can hear you and the call. It's in the Help menu.</li>
-<li><b>Names under the meeting buttons</b> for your first three meetings, and the user guide in the Help menu.</li>
-<li><b>Updates show up sooner.</b> Plus One now looks for one when it opens and every hour.</li>
+<li><b>Fixed: an earlier meeting's topics could carry over</b> into your next meeting on the same chats.</li>
+<li><b>See when your context is in.</b> If you start listening early, a green check and "Context loaded" show under the meeting's title when it's ready. Hover over it to see what was loaded.</li>
+<li><b>Try again.</b> If your context or your meeting's topics can't be loaded, a banner says so.</li>
+<li><b>Start while docs are still being picked.</b> They join the meeting when they're ready, and so do linked docs and pull requests that are still loading.</li>
 </ul>
 ]]></description>
-            <enclosure url="https://github.com/bobcowherd/plusone-releases/releases/download/0.6.0-202612241902/Plus-One-0.6.0-202612241902.dmg" length="228063756" type="application/octet-stream" sparkle:edSignature="/OW2+ye7cCMhQkfUpuc3Uc6TMUXfT/oxtm/YjyWoaFlbcQNgdBN7BAbmLZDOJyqXTcQNjj0LcdZaRC5WcvD4Bg=="/>
+            <enclosure url="https://github.com/bobcowherd/plusone-releases/releases/download/0.6.1-202612251147/Plus-One-0.6.1-202612251147.dmg" length="228046530" type="application/octet-stream" sparkle:edSignature="YHBIJfY9gs7ljksda/4mDq6/vszkvZabQqHjdRquf7DMh76f15TmSJ3mzsG8+UPq8NV0LCbcuBaCBn39BoTPAA=="/>
         </item>
     </channel>
 </rss>
