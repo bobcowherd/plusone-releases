@@ -3,19 +3,23 @@
     <channel>
         <title>Plus One</title>
         <item>
-            <title>0.5.1</title>
-            <pubDate>Wed, 23 Dec 2026 13:30:42 -0800</pubDate>
-            <sparkle:version>202612231325</sparkle:version>
-            <sparkle:shortVersionString>0.5.1</sparkle:shortVersionString>
+            <title>0.6.0</title>
+            <pubDate>Thu, 24 Dec 2026 19:14:27 -0900</pubDate>
+            <sparkle:version>202612241902</sparkle:version>
+            <sparkle:shortVersionString>0.6.0</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
             <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description><![CDATA[<h3>New in 0.5.1</h3>
+            <description><![CDATA[<h3>New in 0.6.0</h3>
 <ul>
-<li><b>Fixed: meetings missing on a very full calendar.</b> Lots of reminders and all-day entries could hide an upcoming meeting. Plus One now keeps looking until it finds your next three, up to two weeks ahead.</li>
-<li><b>Pick for me.</b> If you turned off letting Plus One pick docs for your meetings, a link above the suggested docs turns it on again.</li>
+<li><b>Delete a past meeting.</b> Click the trash in History or on a debrief. Every copy goes, including the ones in your projects. Undo brings it back, or skip the Trash to delete it for good.</li>
+<li><b>Meetings without a debrief</b> now show in History, so you can delete those too.</li>
+<li><b>See a sample meeting.</b> One minute, with sound, to see what Plus One does. It's on the first screen and in the Help menu.</li>
+<li><b>Check your sound</b> before a meeting: Plus One tells you whether it can hear you and the call. It's in the Help menu.</li>
+<li><b>Names under the meeting buttons</b> for your first three meetings, and the user guide in the Help menu.</li>
+<li><b>Updates show up sooner.</b> Plus One now looks for one when it opens and every hour.</li>
 </ul>
 ]]></description>
-            <enclosure url="https://github.com/bobcowherd/plusone-releases/releases/download/0.5.1-202612231325/Plus-One-0.5.1-202612231325.dmg" length="227185742" type="application/octet-stream" sparkle:edSignature="wGwxQezVEINvO5Dvvaai3SayUZslXk0xfzBSp+y/ATpmdDMypUtUqN7urH/R2ZDNtpjga3l4ul5Z1m5NNh4sDQ=="/>
+            <enclosure url="https://github.com/bobcowherd/plusone-releases/releases/download/0.6.0-202612241902/Plus-One-0.6.0-202612241902.dmg" length="228063756" type="application/octet-stream" sparkle:edSignature="/OW2+ye7cCMhQkfUpuc3Uc6TMUXfT/oxtm/YjyWoaFlbcQNgdBN7BAbmLZDOJyqXTcQNjj0LcdZaRC5WcvD4Bg=="/>
         </item>
     </channel>
 </rss>
