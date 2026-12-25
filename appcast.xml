@@ -3,21 +3,18 @@
     <channel>
         <title>Plus One</title>
         <item>
-            <title>0.6.1</title>
-            <pubDate>Fri, 25 Dec 2026 12:01:35 -0900</pubDate>
-            <sparkle:version>202612251147</sparkle:version>
-            <sparkle:shortVersionString>0.6.1</sparkle:shortVersionString>
+            <title>0.6.2</title>
+            <pubDate>Fri, 25 Dec 2026 13:52:10 -0900</pubDate>
+            <sparkle:version>202612251338</sparkle:version>
+            <sparkle:shortVersionString>0.6.2</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
             <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description><![CDATA[<h3>New in 0.6.1</h3>
+            <description><![CDATA[<h3>New in 0.6.2</h3>
 <ul>
-<li><b>Fixed: an earlier meeting's topics could carry over</b> into your next meeting on the same chats.</li>
-<li><b>See when your context is in.</b> If you start listening early, a green check and "Context loaded" show under the meeting's title when it's ready. Hover over it to see what was loaded.</li>
-<li><b>Try again.</b> If your context or your meeting's topics can't be loaded, a banner says so.</li>
-<li><b>Start while docs are still being picked.</b> They join the meeting when they're ready, and so do linked docs and pull requests that are still loading.</li>
+<li><b>Send feedback from inside the app.</b> Choose Help &gt; Send Feedback, write what's working or what isn't, and add your email if you'd like a reply. Only your message, your Plus One and macOS versions and your Mac's model are sent. Nothing from your meetings is attached.</li>
 </ul>
 ]]></description>
-            <enclosure url="https://github.com/bobcowherd/plusone-releases/releases/download/0.6.1-202612251147/Plus-One-0.6.1-202612251147.dmg" length="228046530" type="application/octet-stream" sparkle:edSignature="YHBIJfY9gs7ljksda/4mDq6/vszkvZabQqHjdRquf7DMh76f15TmSJ3mzsG8+UPq8NV0LCbcuBaCBn39BoTPAA=="/>
+            <enclosure url="https://github.com/bobcowherd/plusone-releases/releases/download/0.6.2-202612251338/Plus-One-0.6.2-202612251338.dmg" length="228040562" type="application/octet-stream" sparkle:edSignature="PMRZs5+rsy0AYtX2bYfHcuZx4HMyi+E37tkXF4rrm6DYWL8Ru2imj44VfB7Y4a/izi3VNuSv8uJk1+KgJVbHDQ=="/>
         </item>
     </channel>
 </rss>
