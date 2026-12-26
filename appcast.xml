@@ -3,18 +3,22 @@
     <channel>
         <title>Plus One</title>
         <item>
-            <title>0.6.2</title>
-            <pubDate>Fri, 25 Dec 2026 13:52:10 -0900</pubDate>
-            <sparkle:version>202612251338</sparkle:version>
-            <sparkle:shortVersionString>0.6.2</sparkle:shortVersionString>
+            <title>0.7.0</title>
+            <pubDate>Fri, 25 Dec 2026 22:25:55 -0900</pubDate>
+            <sparkle:version>202612252207</sparkle:version>
+            <sparkle:shortVersionString>0.7.0</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
             <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description><![CDATA[<h3>New in 0.6.2</h3>
+            <description><![CDATA[<h3>New in 0.7.0</h3>
 <ul>
-<li><b>Send feedback from inside the app.</b> Choose Help &gt; Send Feedback, write what's working or what isn't, and add your email if you'd like a reply. Only your message, your Plus One and macOS versions and your Mac's model are sent. Nothing from your meetings is attached.</li>
+<li><b>Preparing costs less.</b> Plus One leaves long command output and tool details out of its own copy of a Claude Code chat. In our tests on a very long chat, loading it cost about a third as much and took less time. Your chat itself is never changed.</li>
+<li><b>You pick for each meeting.</b> Nothing is picked or loaded when Plus One opens, and your picks are cleared when a meeting ends, so you only pay for context you ask for. <b>Use last meeting's agent chats</b> brings them back in one click, with their latest context. If a chat gets new messages after it loads, you'll see a <b>Reload</b> button.</li>
+<li><b>Your latest debriefs come along.</b> When a project's chat loads, the project's recent debriefs are included.</li>
+<li><b>A $30 limit for each meeting.</b> At $30 of Claude usage, new cards pause and you can choose to keep going. The transcript and debrief carry on either way. The cost shown now includes preparing.</li>
+<li><b>Choose Opus or Sonnet when you add your key,</b> and see what a meeting costs under Help &gt; What It Costs.</li>
 </ul>
 ]]></description>
-            <enclosure url="https://github.com/bobcowherd/plusone-releases/releases/download/0.6.2-202612251338/Plus-One-0.6.2-202612251338.dmg" length="228040562" type="application/octet-stream" sparkle:edSignature="PMRZs5+rsy0AYtX2bYfHcuZx4HMyi+E37tkXF4rrm6DYWL8Ru2imj44VfB7Y4a/izi3VNuSv8uJk1+KgJVbHDQ=="/>
+            <enclosure url="https://github.com/bobcowherd/plusone-releases/releases/download/0.7.0-202612252207/Plus-One-0.7.0-202612252207.dmg" length="228360090" type="application/octet-stream" sparkle:edSignature="f70VrO8IpfAWRFKYwO3Pfrlr8/2rx+hMCMrldnUDzzlv3Hg2jizlH/xLm7uFvvMXoWBjojRZ09ytDKZlJCi1CA=="/>
         </item>
     </channel>
 </rss>
