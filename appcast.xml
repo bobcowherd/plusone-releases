@@ -3,20 +3,21 @@
     <channel>
         <title>Plus One</title>
         <item>
-            <title>0.7.1</title>
-            <pubDate>Sat, 26 Dec 2026 18:40:50 -0900</pubDate>
-            <sparkle:version>202612261828</sparkle:version>
-            <sparkle:shortVersionString>0.7.1</sparkle:shortVersionString>
+            <title>0.8.0</title>
+            <pubDate>Sat, 26 Dec 2026 23:26:00 -0900</pubDate>
+            <sparkle:version>202612262304</sparkle:version>
+            <sparkle:shortVersionString>0.8.0</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
             <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description><![CDATA[<h3>New in 0.7.1</h3>
+            <description><![CDATA[<h3>New in 0.8.0</h3>
 <ul>
-<li><b>Meetings cost less.</b> Looking something up in your files now costs less than a cent, which takes about 50 cents to $1 off a busy 30-minute meeting. A lookup can take about a second longer.</li>
-<li><b>Better answers when files disagree.</b> Plus One checks more than one file on a subject and gives you the current fact. If nothing settles it, you see both, with their sources.</li>
-<li><b>New cost estimates</b> in Help &gt; What It Costs.</li>
+<li><b>Brainstorm.</b> Working something out together, like a pitch, a strategy or a plan? Turn on Brainstorm in Meeting prep, and Plus One brings ideas while you talk. Each one builds on something in your own agent chats, files and docs, and says what. There's nothing to type.</li>
+<li><b>Quiet, and up to you.</b> Ideas never make a sound. Turn them off or on during the meeting with Ideas on, beside the cards. Corrections and answers come as they always do.</li>
+<li><b>Ideas in the debrief.</b> See which ideas you took up and which weren't discussed.</li>
+<li>Brainstorm is off unless you turn it on for a meeting. It adds about $1.50 to a 30-minute meeting.</li>
 </ul>
 ]]></description>
-            <enclosure url="https://github.com/bobcowherd/plusone-releases/releases/download/0.7.1-202612261828/Plus-One-0.7.1-202612261828.dmg" length="228273946" type="application/octet-stream" sparkle:edSignature="4gwJ+Rj1roEQK/l5oFKmMeDpRbGtqpPzAa+/sjvZ4c/EjDzbfWYvPWCO0bBMAdu1A35ZikTx25G6oOq6r3eXAQ=="/>
+            <enclosure url="https://github.com/bobcowherd/plusone-releases/releases/download/0.8.0-202612262304/Plus-One-0.8.0-202612262304.dmg" length="228506435" type="application/octet-stream" sparkle:edSignature="WJICNqRbUPLrSVr3hPWQjKkwin/NhisUT+ho+8C1APFcnHIFf+Ete/jqxpcAL7P8VlKJu3aySZVX1ePSrvgCCQ=="/>
         </item>
     </channel>
 </rss>
