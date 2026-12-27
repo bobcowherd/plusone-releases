@@ -3,21 +3,21 @@
     <channel>
         <title>Plus One</title>
         <item>
-            <title>0.8.0</title>
-            <pubDate>Sat, 26 Dec 2026 23:26:00 -0900</pubDate>
-            <sparkle:version>202612262304</sparkle:version>
-            <sparkle:shortVersionString>0.8.0</sparkle:shortVersionString>
+            <title>0.9.0</title>
+            <pubDate>Sun, 27 Dec 2026 00:57:50 -0900</pubDate>
+            <sparkle:version>202612270037</sparkle:version>
+            <sparkle:shortVersionString>0.9.0</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
             <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description><![CDATA[<h3>New in 0.8.0</h3>
+            <description><![CDATA[<h3>New in 0.9.0</h3>
 <ul>
-<li><b>Brainstorm.</b> Working something out together, like a pitch, a strategy or a plan? Turn on Brainstorm in Meeting prep, and Plus One brings ideas while you talk. Each one builds on something in your own agent chats, files and docs, and says what. There's nothing to type.</li>
-<li><b>Quiet, and up to you.</b> Ideas never make a sound. Turn them off or on during the meeting with Ideas on, beside the cards. Corrections and answers come as they always do.</li>
-<li><b>Ideas in the debrief.</b> See which ideas you took up and which weren't discussed.</li>
-<li>Brainstorm is off unless you turn it on for a meeting. It adds about $1.50 to a 30-minute meeting.</li>
+<li><b>Use an OpenAI key.</b> Plus One now runs on an Anthropic or an OpenAI API key. Add either one, and the whole meeting uses that company's models.</li>
+<li><b>GPT-6.2 Sol</b> comes with the OpenAI key. It costs the least, about $1.50 for a busy 30-minute meeting with one agent chat. We've only tested it on made-up meetings so far, where its accuracy was similar to Sonnet's. Tell us how it does in yours with Help > Send Feedback.</li>
+<li><b>Choose your model in one place.</b> The key button at the top shows the model you're using. Click it to switch between Opus, Sonnet and GPT-6.2 Sol, with the price of each.</li>
+<li><b>Your Google docs stay your call.</b> If you've connected Google, Plus One asks before sending anything from it to OpenAI.</li>
 </ul>
 ]]></description>
-            <enclosure url="https://github.com/bobcowherd/plusone-releases/releases/download/0.8.0-202612262304/Plus-One-0.8.0-202612262304.dmg" length="228506435" type="application/octet-stream" sparkle:edSignature="WJICNqRbUPLrSVr3hPWQjKkwin/NhisUT+ho+8C1APFcnHIFf+Ete/jqxpcAL7P8VlKJu3aySZVX1ePSrvgCCQ=="/>
+            <enclosure url="https://github.com/bobcowherd/plusone-releases/releases/download/0.9.0-202612270037/Plus-One-0.9.0-202612270037.dmg" length="228662926" type="application/octet-stream" sparkle:edSignature="/YwMJmH5bF8ggge3pHJSs8UuS9W57ldUTXdHv1S3OipePuSlp3h1kQ6wJZyheKLulGCpSgC4mNf76FRpTCYHAQ=="/>
         </item>
     </channel>
 </rss>
