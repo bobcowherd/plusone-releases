@@ -3,19 +3,18 @@
     <channel>
         <title>Plus One</title>
         <item>
-            <title>0.10.1</title>
-            <pubDate>Sun, 27 Dec 2026 19:14:31 -0900</pubDate>
-            <sparkle:version>202612271901</sparkle:version>
-            <sparkle:shortVersionString>0.10.1</sparkle:shortVersionString>
+            <title>0.10.2</title>
+            <pubDate>Sun, 27 Dec 2026 20:14:07 -0900</pubDate>
+            <sparkle:version>202612272001</sparkle:version>
+            <sparkle:shortVersionString>0.10.2</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
             <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description><![CDATA[<h3>New in 0.10.1</h3>
+            <description><![CDATA[<h3>New in 0.10.2</h3>
 <ul>
-<li><b>Agent chats in the right order.</b> Chats are now listed by their last message. Before, an old chat could show up as recent, and Add my most recent could pick it.</li>
-<li><b>Card sound</b> replaces Alerts, in Settings and during a meeting. It only turns the chime on or off, important cards always keep their color, and Plus One remembers your choice.</li>
+<li><b>Clearer notes on Observe and Brainstorm.</b> Observe checks shared screens against your chats and files, and notes what it read in the debrief, so your agent can use it later. Brainstorm's price is now shown per 30 minutes.</li>
 </ul>
 ]]></description>
-            <enclosure url="https://github.com/bobcowherd/plusone-releases/releases/download/0.10.1-202612271901/Plus-One-0.10.1-202612271901.dmg" length="228922894" type="application/octet-stream" sparkle:edSignature="//M2bOo0KjoQ/1j0roj0tLcqqY657mV9Elf2FKQkXxtAyEmgYHdDRTbM2KQsggI9URSo1wYoNLdE9TTh5l6HDw=="/>
+            <enclosure url="https://github.com/bobcowherd/plusone-releases/releases/download/0.10.2-202612272001/Plus-One-0.10.2-202612272001.dmg" length="228928544" type="application/octet-stream" sparkle:edSignature="7b7Oz5EDgToVT/RSPCBjkt3SV0aZwpeKogYPMDxTEIBnDs1UU1W5rtIsWggh6IKRqxtyLAf+6IQzHkg8mkIuCA=="/>
         </item>
     </channel>
 </rss>
