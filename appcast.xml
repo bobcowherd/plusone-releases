@@ -3,23 +3,19 @@
     <channel>
         <title>Plus One</title>
         <item>
-            <title>0.10.0</title>
-            <pubDate>Sun, 27 Dec 2026 18:51:48 -0900</pubDate>
-            <sparkle:version>202612271837</sparkle:version>
-            <sparkle:shortVersionString>0.10.0</sparkle:shortVersionString>
+            <title>0.10.1</title>
+            <pubDate>Sun, 27 Dec 2026 19:14:31 -0900</pubDate>
+            <sparkle:version>202612271901</sparkle:version>
+            <sparkle:shortVersionString>0.10.1</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
             <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description><![CDATA[<h3>New in 0.10.0</h3>
+            <description><![CDATA[<h3>New in 0.10.1</h3>
 <ul>
-<li><b>A simpler start screen.</b> Pick an agent chat and start. Your last meeting's chat is at the top of the list, and one chat is usually enough. Click Add another agent chat for more, up to 5.</li>
-<li><b>See what's ready.</b> Each chat says when its context is loaded. With several chats, you can see which folders still need setting up and what's missing.</li>
-<li><b>Get ready now</b> replaces Prepare. It's optional: it reads what you've added before the meeting, so the first cards come sooner.</li>
-<li><b>Names under the meeting buttons.</b> You can turn them off in Settings.</li>
-<li><b>One Settings window</b> for your model and keys, Google and GitHub, folders, and the meeting screen. Click the gear, or press Command-comma.</li>
-<li><b>Folder settings</b> (was Project settings) is shorter, and shows what Plus One can read and which files are current.</li>
+<li><b>Agent chats in the right order.</b> Chats are now listed by their last message. Before, an old chat could show up as recent, and Add my most recent could pick it.</li>
+<li><b>Card sound</b> replaces Alerts, in Settings and during a meeting. It only turns the chime on or off, important cards always keep their color, and Plus One remembers your choice.</li>
 </ul>
 ]]></description>
-            <enclosure url="https://github.com/bobcowherd/plusone-releases/releases/download/0.10.0-202612271837/Plus-One-0.10.0-202612271837.dmg" length="228909539" type="application/octet-stream" sparkle:edSignature="crE1UEsYv5YRkSrIKN6CiaCswfG5O0b/6Cqx0MwBl7+u1QuZ0YO+DaDJqzBnr3Cr7tHFZFlRPvehL0UhWeTrCA=="/>
+            <enclosure url="https://github.com/bobcowherd/plusone-releases/releases/download/0.10.1-202612271901/Plus-One-0.10.1-202612271901.dmg" length="228922894" type="application/octet-stream" sparkle:edSignature="//M2bOo0KjoQ/1j0roj0tLcqqY657mV9Elf2FKQkXxtAyEmgYHdDRTbM2KQsggI9URSo1wYoNLdE9TTh5l6HDw=="/>
         </item>
     </channel>
 </rss>
