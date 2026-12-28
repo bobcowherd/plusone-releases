@@ -3,18 +3,22 @@
     <channel>
         <title>Plus One</title>
         <item>
-            <title>0.10.2</title>
-            <pubDate>Sun, 27 Dec 2026 20:14:07 -0900</pubDate>
-            <sparkle:version>202612272001</sparkle:version>
-            <sparkle:shortVersionString>0.10.2</sparkle:shortVersionString>
+            <title>0.11.0</title>
+            <pubDate>Mon, 28 Dec 2026 03:40:04 -0900</pubDate>
+            <sparkle:version>202612280324</sparkle:version>
+            <sparkle:shortVersionString>0.11.0</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
             <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description><![CDATA[<h3>New in 0.10.2</h3>
+            <description><![CDATA[<h3>New in 0.11.0</h3>
 <ul>
-<li><b>Clearer notes on Observe and Brainstorm.</b> Observe checks shared screens against your chats and files, and notes what it read in the debrief, so your agent can use it later. Brainstorm's price is now shown per 30 minutes.</li>
+<li><b>Ten languages, even several in one meeting.</b> English, Mandarin, Cantonese, Japanese, Korean, Spanish, French, German, Italian and Portuguese. You read everything in English, with the original words underneath. Add languages on the start screen, or when Plus One hears a new one and offers. It all runs on your Mac, at no extra cost.</li>
+<li><b>Knows who's talking in a room.</b> When several people sit around your Mac, Plus One tells them apart by voice and names them when they're introduced. Click any name to add or correct it, during the meeting or after. It isn't perfect, so tell us how it does with Help > Send Feedback.</li>
+<li><b>General knowledge, clearly labeled.</b> Ask a question your files don't cover and you still get an answer. Brainstorm now combines your files with general knowledge too.</li>
+<li><b>No more false warning about sound.</b> In a meeting in a room, Plus One no longer says it can't hear your computer.</li>
+<li><b>Fixed:</b> sound held in memory during a meeting is now released as soon as the meeting ends. It was never saved to your Mac.</li>
 </ul>
 ]]></description>
-            <enclosure url="https://github.com/bobcowherd/plusone-releases/releases/download/0.10.2-202612272001/Plus-One-0.10.2-202612272001.dmg" length="228928544" type="application/octet-stream" sparkle:edSignature="7b7Oz5EDgToVT/RSPCBjkt3SV0aZwpeKogYPMDxTEIBnDs1UU1W5rtIsWggh6IKRqxtyLAf+6IQzHkg8mkIuCA=="/>
+            <enclosure url="https://github.com/bobcowherd/plusone-releases/releases/download/0.11.0-202612280324/Plus-One-0.11.0-202612280324.dmg" length="299048469" type="application/octet-stream" sparkle:edSignature="gWFMdNNauYGRvZhNV6DlaBMmoNI+7tBu1tFexuDN4+gMgQ9sR36geYb9o8XO/cusZtHvmq1E9fMDc5Ky4hIyAA=="/>
         </item>
     </channel>
 </rss>
