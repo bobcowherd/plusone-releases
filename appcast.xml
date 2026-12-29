@@ -3,20 +3,18 @@
     <channel>
         <title>Plus One</title>
         <item>
-            <title>0.12.0</title>
-            <pubDate>Mon, 28 Dec 2026 19:56:13 -0900</pubDate>
-            <sparkle:version>202612281940</sparkle:version>
-            <sparkle:shortVersionString>0.12.0</sparkle:shortVersionString>
+            <title>0.12.1</title>
+            <pubDate>Mon, 28 Dec 2026 20:40:48 -0900</pubDate>
+            <sparkle:version>202612282024</sparkle:version>
+            <sparkle:shortVersionString>0.12.1</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
             <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description><![CDATA[<h3>New in 0.12.0</h3>
+            <description><![CDATA[<h3>New in 0.12.1</h3>
 <ul>
-<li><b>Plus One in your language.</b> If your Mac is in Spanish, French, German, Italian, Brazilian Portuguese, Japanese, Korean, or Simplified or Traditional Chinese, so is Plus One: screens, Help, transcripts, cards and debriefs. To choose a language just for Plus One, use System Settings > General > Language &amp; Region > Applications. The translations are new, so if something sounds wrong, tell us with Help > Send Feedback.</li>
-<li><b>Fewer missed corrections.</b> Plus One sometimes held back a useful card because an earlier one looked similar, or because one check took too long. You may see about one more card with a chime per meeting.</li>
-<li><b>Your kind of English.</b> Transcripts use the English spelling your Mac is set to, such as "colour" in the UK.</li>
+<li><b>Typed questions now use your agent chats.</b> Type a question during a meeting and Plus One looks in the chats you picked as well as your files. If a chat and a file disagree, it goes with the newer one and tells you where the answer came from.</li>
 </ul>
 ]]></description>
-            <enclosure url="https://github.com/bobcowherd/plusone-releases/releases/download/0.12.0-202612281940/Plus-One-0.12.0-202612281940.dmg" length="300231502" type="application/octet-stream" sparkle:edSignature="R0Ahl8j5UUixi5+kSItdpBwNaX/UK0iB6wqwF5+IGQsodw6qOZ/mZrwT67C6Q899Ozi46O6K0T9XpLGhPDB+AA=="/>
+            <enclosure url="https://github.com/bobcowherd/plusone-releases/releases/download/0.12.1-202612282024/Plus-One-0.12.1-202612282024.dmg" length="300003522" type="application/octet-stream" sparkle:edSignature="aVY+fWSnEvil0kc49BnyYOQrZOwD071b+XkmHMDR0F2olHQx1OA88lGFLWLOxhdNhJvHBmKz0WHQi+Mdh2XUCw=="/>
         </item>
     </channel>
 </rss>
