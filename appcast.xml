@@ -3,22 +3,20 @@
     <channel>
         <title>Plus One</title>
         <item>
-            <title>0.11.0</title>
-            <pubDate>Mon, 28 Dec 2026 03:40:04 -0900</pubDate>
-            <sparkle:version>202612280324</sparkle:version>
-            <sparkle:shortVersionString>0.11.0</sparkle:shortVersionString>
+            <title>0.12.0</title>
+            <pubDate>Mon, 28 Dec 2026 19:56:13 -0900</pubDate>
+            <sparkle:version>202612281940</sparkle:version>
+            <sparkle:shortVersionString>0.12.0</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
             <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description><![CDATA[<h3>New in 0.11.0</h3>
+            <description><![CDATA[<h3>New in 0.12.0</h3>
 <ul>
-<li><b>Ten languages, even several in one meeting.</b> English, Mandarin, Cantonese, Japanese, Korean, Spanish, French, German, Italian and Portuguese. You read everything in English, with the original words underneath. Add languages on the start screen, or when Plus One hears a new one and offers. It all runs on your Mac, at no extra cost.</li>
-<li><b>Knows who's talking in a room.</b> When several people sit around your Mac, Plus One tells them apart by voice and names them when they're introduced. Click any name to add or correct it, during the meeting or after. It isn't perfect, so tell us how it does with Help > Send Feedback.</li>
-<li><b>General knowledge, clearly labeled.</b> Ask a question your files don't cover and you still get an answer. Brainstorm now combines your files with general knowledge too.</li>
-<li><b>No more false warning about sound.</b> In a meeting in a room, Plus One no longer says it can't hear your computer.</li>
-<li><b>Fixed:</b> sound held in memory during a meeting is now released as soon as the meeting ends. It was never saved to your Mac.</li>
+<li><b>Plus One in your language.</b> If your Mac is in Spanish, French, German, Italian, Brazilian Portuguese, Japanese, Korean, or Simplified or Traditional Chinese, so is Plus One: screens, Help, transcripts, cards and debriefs. To choose a language just for Plus One, use System Settings > General > Language &amp; Region > Applications. The translations are new, so if something sounds wrong, tell us with Help > Send Feedback.</li>
+<li><b>Fewer missed corrections.</b> Plus One sometimes held back a useful card because an earlier one looked similar, or because one check took too long. You may see about one more card with a chime per meeting.</li>
+<li><b>Your kind of English.</b> Transcripts use the English spelling your Mac is set to, such as "colour" in the UK.</li>
 </ul>
 ]]></description>
-            <enclosure url="https://github.com/bobcowherd/plusone-releases/releases/download/0.11.0-202612280324/Plus-One-0.11.0-202612280324.dmg" length="299048469" type="application/octet-stream" sparkle:edSignature="gWFMdNNauYGRvZhNV6DlaBMmoNI+7tBu1tFexuDN4+gMgQ9sR36geYb9o8XO/cusZtHvmq1E9fMDc5Ky4hIyAA=="/>
+            <enclosure url="https://github.com/bobcowherd/plusone-releases/releases/download/0.12.0-202612281940/Plus-One-0.12.0-202612281940.dmg" length="300231502" type="application/octet-stream" sparkle:edSignature="R0Ahl8j5UUixi5+kSItdpBwNaX/UK0iB6wqwF5+IGQsodw6qOZ/mZrwT67C6Q899Ozi46O6K0T9XpLGhPDB+AA=="/>
         </item>
     </channel>
 </rss>
