@@ -3,18 +3,18 @@
     <channel>
         <title>Plus One</title>
         <item>
-            <title>0.12.1</title>
-            <pubDate>Mon, 28 Dec 2026 20:40:48 -0900</pubDate>
-            <sparkle:version>202612282024</sparkle:version>
-            <sparkle:shortVersionString>0.12.1</sparkle:shortVersionString>
+            <title>0.12.2</title>
+            <pubDate>Mon, 28 Dec 2026 21:51:52 -0900</pubDate>
+            <sparkle:version>202612282136</sparkle:version>
+            <sparkle:shortVersionString>0.12.2</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
             <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description><![CDATA[<h3>New in 0.12.1</h3>
+            <description><![CDATA[<h3>New in 0.12.2</h3>
 <ul>
-<li><b>Typed questions now use your agent chats.</b> Type a question during a meeting and Plus One looks in the chats you picked as well as your files. If a chat and a file disagree, it goes with the newer one and tells you where the answer came from.</li>
+<li><b>A smaller download.</b> Downloading Plus One and its updates now takes about 218 MB instead of 286 MB. Nothing has been removed.</li>
 </ul>
 ]]></description>
-            <enclosure url="https://github.com/bobcowherd/plusone-releases/releases/download/0.12.1-202612282024/Plus-One-0.12.1-202612282024.dmg" length="300003522" type="application/octet-stream" sparkle:edSignature="aVY+fWSnEvil0kc49BnyYOQrZOwD071b+XkmHMDR0F2olHQx1OA88lGFLWLOxhdNhJvHBmKz0WHQi+Mdh2XUCw=="/>
+            <enclosure url="https://github.com/bobcowherd/plusone-releases/releases/download/0.12.2-202612282136/Plus-One-0.12.2-202612282136.dmg" length="232003078" type="application/octet-stream" sparkle:edSignature="1nM/jXOLoJ8vj9WOBW8IUwnHCk5qstVhmA80qDqg/x4Svw6aQJ3amD9lJ6vnI69z1A41g32miY2NW6nRDfIuDQ=="/>
         </item>
     </channel>
 </rss>
